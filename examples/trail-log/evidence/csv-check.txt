@@ -1,0 +1,3 @@
+Example test receipt, 2026-11-28, revision r17 (fictional)
+PASS header and field order
+FAIL embedded comma: expected one note field "ridge, east"; received two fields
